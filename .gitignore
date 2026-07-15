@@ -1,0 +1,9 @@
+# backend
+backend/wiki.db
+backend/__pycache__/
+backend/venv/
+*.pyc
+
+# frontend
+frontend/node_modules/
+frontend/dist/
